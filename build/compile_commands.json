@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/26872/Desktop/robocon/work/8.10/stack/build",
+  "command": "C:\\mingw64\\bin\\gcc.exe  @CMakeFiles/S.dir/includes_C.rsp -g -o CMakeFiles\\S.dir\\src\\main.c.obj -c C:\\Users\\26872\\Desktop\\robocon\\work\\8.10\\stack\\src\\main.c",
+  "file": "C:/Users/26872/Desktop/robocon/work/8.10/stack/src/main.c",
+  "output": "CMakeFiles/S.dir/src/main.c.obj"
+},
+{
+  "directory": "C:/Users/26872/Desktop/robocon/work/8.10/stack/build",
+  "command": "C:\\mingw64\\bin\\gcc.exe  @CMakeFiles/S.dir/includes_C.rsp -g -o CMakeFiles\\S.dir\\src\\stack.c.obj -c C:\\Users\\26872\\Desktop\\robocon\\work\\8.10\\stack\\src\\stack.c",
+  "file": "C:/Users/26872/Desktop/robocon/work/8.10/stack/src/stack.c",
+  "output": "CMakeFiles/S.dir/src/stack.c.obj"
+}
+]
